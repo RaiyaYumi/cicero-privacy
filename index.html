@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Cicero Reader</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1F2024; background: #F7F5F0; max-width: 760px; margin: 0 auto; padding: 32px 20px; }
+    h1, h2 { color: #2D4A3E; }
+    .card { background: #FFFDF9; border: 1px solid #E0DDD4; border-radius: 14px; padding: 24px 28px; }
+    .meta { color: #52545B; font-size: 0.92rem; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy for Cicero Reader</h1>
+    <p class="meta">Package: <code>com.luckytases.cicero</code> &bull; Effective Date: December 10, 2026</p>
+
+    <p><strong>Cicero Reader</strong> ("Cicero", "we", "our") is an offline-first e-book, document, and language-learning reader built with strict privacy principles. We do not run ads, we do not include analytics or tracking SDKs, and we do not operate any backend server that collects your personal data.</p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>All reading progress, highlights, bookmarks, notes, vocabulary cards, reading history, dictionaries, and app preferences are stored exclusively in local storage on your device. You may export or delete this data at any time using Cicero's local Backup/Export tools or by uninstalling the app.</p>
+
+    <h2>2. Read-Only File Access (Android Storage Access Framework)</h2>
+    <p>Cicero uses Android's Storage Access Framework (SAF) strictly in read-only mode to read the book and dictionary folders you explicitly choose. Cicero never modifies, renames, uploads, or deletes your personal files on device storage.</p>
+
+    <h2>3. Optional Online Features &amp; API Keys</h2>
+    <ul>
+      <li><strong>Translation &amp; AI Providers (Optional):</strong> If you explicitly tap "Translate", only the selected text snippet is sent directly from your device to the translation provider you selected (e.g., Google Translate, DeepL, OpenAI, Gemini, or Claude). Any personal API keys you enter are stored locally using Android's hardware-backed EncryptedSharedPreferences and are never sent to us.</li>
+      <li><strong>On-Device OCR &amp; Offline Translation (Optional):</strong> ML Kit text recognition and offline translation models run directly on your device after optional model download from Google.</li>
+      <li><strong>Book Metadata Lookup (Optional):</strong> Only triggered when you manually request online cover/metadata lookup for a book.</li>
+    </ul>
+
+    <h2>4. Optional Permissions</h2>
+    <ul>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Requested only if you choose to use the optional speaking-practice feature inside the Vocabulary Trainer. Audio is processed locally/by your device's speech recognizer and is never stored or uploaded by Cicero.</li>
+      <li><strong>Notifications &amp; Media Playback (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Used solely to display media controls while Text-to-Speech (TTS) audiobook reading is active.</li>
+    </ul>
+
+    <h2>5. In-App Purchases</h2>
+    <p>Cicero offers an optional one-time in-app purchase ("Cicero Supporter Pack") processed exclusively by <strong>Google Play Billing</strong>. We do not receive or store your credit card, billing address, or financial details. Please refer to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> for details on Play Store payment processing.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Cicero does not knowingly collect personal information from children or any users.</p>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>If this Privacy Policy is updated, the revised date will be posted on this page. For questions or support, please contact the developer via the email address listed on the Cicero Google Play Store page.</p>
+  </div>
+</body>
+</html>
